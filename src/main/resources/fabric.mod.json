@@ -1,0 +1,44 @@
+{
+ "schemaVersion": 1,
+ "id": "move-visuals",
+ "version": "1.0.0+mc1.21.4",
+ "name": "Move Visuals",
+ "description": "Move Visuals. Based on wifi Visuals by poppo (PanPoppo), MIT License.",
+ "authors": [
+  "poppo"
+ ],
+ "license": "MIT",
+ "icon": "assets/move-visuals/icon.png",
+ "environment": "client",
+ "entrypoints": {
+  "fabric-datagen": [
+   "com.poppo.wifiVisuals.client.WifiVisualsDataGenerator"
+  ],
+  "client": [
+   "com.poppo.wifiVisuals.client.WifiVisualsClient"
+  ],
+  "main": [
+   "com.poppo.wifiVisuals.WifiVisuals"
+  ]
+ },
+ "mixins": [
+  "move-visuals.mixins.json",
+  {
+   "config": "move-visuals.client.mixins.json",
+   "environment": "client"
+  }
+ ],
+ "depends": {
+  "fabricloader": ">=0.19.5",
+  "fabric-api": ">=0.119.4+1.21.4",
+  "fabric-entity-events-v1": "*",
+  "fabric-events-interaction-v0": "*",
+  "fabric-key-binding-api-v1": "*",
+  "fabric-lifecycle-events-v1": "*",
+  "fabric-message-api-v1": "*",
+  "fabric-rendering-v1": "*",
+  "fabric-resource-loader-v0": "*",
+  "minecraft": "1.21.4",
+  "java": ">=21"
+ }
+}

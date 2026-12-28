@@ -1,0 +1,517 @@
+{
+ "format": "move-visuals-profile",
+ "version": 14,
+ "modules": {
+  "menu_background": {
+   "enabled": true,
+   "settings": {
+    "background": "background_aurora_flow",
+    "rainbow": false,
+    "dim": 25.0
+   }
+  },
+  "cosmetics": {
+   "settings": {
+    "hat": true
+   }
+  },
+  "custom_sky": {
+   "enabled": true,
+   "settings": {
+    "preset": "golden_energy",
+    "brightness": 0.95,
+    "fog_match": 0.9
+   }
+  },
+  "fog": {
+   "settings": {
+    "density": 0.22,
+    "start": 28.0,
+    "mist_density": 0.54,
+    "color_mode": "custom",
+    "color": {
+     "argb": "#FFE0E0E0",
+     "theme": false
+    }
+   }
+  },
+  "particles": {
+   "enabled": false,
+   "settings": {
+    "type": "galaxies",
+    "amount": 1.3,
+    "size": 0.85,
+    "radius": 15.0,
+    "wind": 0.3,
+    "glow": 1.3
+   }
+  },
+  "lyrics_3d": {
+   "enabled": true,
+   "settings": {
+    "source": "any_player",
+    "font": "minecraft",
+    "chunk_words": 3.0,
+    "animation": "typewriter",
+    "exit": "rain",
+    "color2": {
+     "argb": "#FFECECEC",
+     "theme": false
+    },
+    "color3": {
+     "argb": "#FFE3E3E3",
+     "theme": false
+    },
+    "glow": false,
+    "facing": "upright",
+    "distance": 24.0,
+    "more": true,
+    "rows": 1.0,
+    "through_walls": true
+   }
+  },
+  "wet_floor": {
+   "settings": {
+    "puddles": 1.0,
+    "ripples": 0.87,
+    "gloss": 0.8,
+    "quality": "low"
+   }
+  },
+  "better_rain": {
+   "enabled": true,
+   "settings": {
+    "style": "snowflakes",
+    "only_when_raining": false,
+    "ignore_ceiling": true,
+    "density": 0.25
+   }
+  },
+  "aurora": {
+   "settings": {
+    "style": "fire",
+    "when": "always",
+    "tint": {
+     "argb": "#FFFFFFFF",
+     "theme": false
+    }
+   }
+  },
+  "ambience": {
+   "settings": {
+    "time_of_day": 17950.0
+   }
+  },
+  "block_shockwave": {
+   "enabled": false,
+   "settings": {
+    "trigger": "land",
+    "wave_style": "classic",
+    "pattern": "burst",
+    "height": 0.9,
+    "sides": "rainbow",
+    "color": {
+     "argb": "#FFD7D7D7",
+     "theme": false
+    }
+   }
+  },
+  "edge_glow": {
+   "settings": {
+    "style": "marble",
+    "targets": "blocks",
+    "width": 0.5,
+    "intensity": 0.55,
+    "darken": 0.17
+   }
+  },
+  "color_grading": {
+   "enabled": true,
+   "settings": {
+    "preset": "cg_vivid",
+    "saturation": 1.5,
+    "vibrance": 0.3,
+    "contrast": 1.1,
+    "brightness": 0.0,
+    "tint": {
+     "argb": "#FFF2F2F2",
+     "theme": false
+    },
+    "shadow_tint": {
+     "argb": "#FFE1E1E1",
+     "theme": false
+    },
+    "highlight_tint": {
+     "argb": "#FFF3F3F3",
+     "theme": false
+    },
+    "shadows": 0.0,
+    "daylight_palette": 1.0
+   }
+  },
+  "block_outline": {
+   "settings": {
+    "width": 1.7
+   }
+  },
+  "crosshair": {
+   "settings": {
+    "size": 4.5
+   },
+   "enabled": true
+  },
+  "hit_color": {
+   "enabled": false,
+   "settings": {
+    "color": {
+     "argb": "#FFDCDCDC",
+     "theme": false
+    },
+    "strength": 0.65
+   }
+  },
+  "target_esp": {
+   "enabled": false,
+   "settings": {
+    "mode": "mist4",
+    "trigger": "look",
+    "size": 0.6,
+    "square_style": "rotating"
+   }
+  },
+  "player_esp": {
+   "settings": {
+    "range": 24.0
+   }
+  },
+  "kill_effects": {
+   "enabled": true,
+   "settings": {
+    "effect": "angel",
+    "sound": "undertale",
+    "volume": 0.9
+   }
+  },
+  "hitboxes": {
+   "settings": {
+    "color_mode": "rainbow"
+   },
+   "enabled": true
+  },
+  "hit_effects": {
+   "settings": {
+    "mode": "sparks"
+   }
+  },
+  "hit_particles": {
+   "enabled": false,
+   "settings": {
+    "shape": "dreamy"
+   }
+  },
+  "hit_sounds": {
+   "enabled": true,
+   "settings": {
+    "sound": "smite",
+    "crit_mode": "other",
+    "crit_shift": 12.0,
+    "crit_sound": "mc_crit",
+    "volume": 3.0,
+    "combo_reset": 1.5
+   }
+  },
+  "eat_sounds": {
+   "settings": {
+    "normal_sound": "eat_crunch"
+   },
+   "enabled": true
+  },
+  "damage_numbers": {
+   "settings": {
+    "font": "minecraft"
+   }
+  },
+  "jump_circles": {
+   "settings": {
+    "style": "hexagon"
+   }
+  },
+  "trails": {
+   "enabled": false,
+   "settings": {
+    "style": "trail_constellation",
+    "color": {
+     "argb": "#FFFFFFFF",
+     "theme": true
+    }
+   }
+  },
+  "halo": {
+   "enabled": false,
+   "settings": {
+    "style": "crown3d"
+   }
+  },
+  "wings": {
+   "enabled": true,
+   "settings": {
+    "style": "wing_voidwyrm",
+    "opacity": 0.85
+   }
+  },
+  "capes": {
+   "settings": {
+    "cape_texture": "community_56b40332b1fda9977563bee0f0061a2314ce8429fa4f7a0db64a69a382e4d93f",
+    "wind": 0.35,
+    "others": false
+   },
+   "enabled": true
+  },
+  "custom_capes": {
+   "enabled": true
+  },
+  "player_aura": {
+   "enabled": true,
+   "settings": {
+    "style": "aura_prism_court",
+    "second_style": "aura_comet_lanes",
+    "count": 3.0
+   }
+  },
+  "entity_glow": {
+   "settings": {
+    "style": "neon",
+    "width": 2.6,
+    "intensity": 0.3,
+    "fill": 0.07,
+    "speed": 0.4
+   }
+  },
+  "glass_outline": {
+   "settings": {
+    "intensity": 0.2,
+    "see_through": 0.15,
+    "body_tint": 0.35,
+    "edge": 0.7,
+    "refraction": 0.35,
+    "shine": 1.0,
+    "theme_colors": false,
+    "color": {
+     "argb": "#FFF8F8F8",
+     "theme": false
+    },
+    "wave_stain": 1.0
+   }
+  },
+  "companion": {
+   "enabled": false
+  },
+  "player_animations": {
+   "enabled": true,
+   "settings": {
+    "legs": "split",
+    "split_angle": 55.0
+   }
+  },
+  "see_through": {
+   "enabled": false
+  },
+  "motion_blur": {
+   "enabled": false,
+   "settings": {
+    "strength": 0.2,
+    "quality": "high"
+   }
+  },
+  "view_model": {
+   "enabled": false,
+   "settings": {
+    "hands": "left_hand",
+    "x": 0.16,
+    "y": 0.12,
+    "z": -0.16,
+    "rot_x": 16.0,
+    "rot_y": 24.0,
+    "rot_z": -20.0,
+    "scale": 0.55
+   }
+  },
+  "hand_shader": {
+   "settings": {
+    "style": "hand_galaxy",
+    "color": {
+     "argb": "#FFEDEDED",
+     "theme": false
+    },
+    "intensity": 1.25,
+    "radius": 6.0
+   }
+  },
+  "swing_animations": {
+   "settings": {
+    "style": "swing_classic",
+    "custom_from_anchor_y": -0.2,
+    "custom_to_anchor_y": -0.2,
+    "custom_to_offset_x": -0.2,
+    "custom_to_offset_y": 0.08,
+    "custom_to_offset_z": -0.12
+   },
+   "enabled": true
+  },
+  "watermark": {
+   "enabled": false,
+   "settings": {
+    "clock": true
+   },
+   "hud": {
+    "anchor": 4,
+    "x": 107.375244,
+    "y": 122.60778
+   }
+  },
+  "module_list": {
+   "enabled": false
+  },
+  "target_hud": {
+   "settings": {
+    "scale": 0.95,
+    "style": "target_equipment",
+    "follow_side": "inside",
+    "bar_color": "health",
+    "armor_diff": true,
+    "distance": true,
+    "range": 14.0,
+    "timeout": 6.0,
+    "hud_surface": "hud_liquid"
+   },
+   "hud": {
+    "anchor": 1,
+    "x": 102.0,
+    "y": 157.79486
+   }
+  },
+  "combo_hud": {
+   "enabled": false
+  },
+  "health_hud": {
+   "settings": {
+    "scale": 0.85
+   },
+   "hud": {
+    "anchor": 0,
+    "x": 228.775,
+    "y": 222.69485
+   }
+  },
+  "target_health": {
+   "enabled": false,
+   "settings": {
+    "scale": 0.75
+   },
+   "hud": {
+    "anchor": 3,
+    "x": 172.0,
+    "y": 248.46902
+   }
+  },
+  "notifications": {
+   "enabled": false
+  },
+  "keystrokes": {
+   "enabled": false,
+   "settings": {
+    "opacity": 0.45
+   }
+  },
+  "potion_hud": {
+   "hud": {
+    "anchor": 0,
+    "x": 17.5,
+    "y": 165.0
+   }
+  },
+  "cooldowns": {
+   "enabled": false,
+   "hud": {
+    "anchor": 3,
+    "x": 4.0,
+    "y": 188.0
+   }
+  },
+  "media_card": {
+   "enabled": false,
+   "settings": {
+    "compact_when_idle": true
+   },
+   "hud": {
+    "anchor": 4,
+    "x": -31.0,
+    "y": 40.01295,
+    "docked": true
+   }
+  },
+  "floating_hud": {
+   "enabled": true,
+   "settings": {
+    "potions": false,
+    "cooldowns": false,
+    "coords": true
+   },
+   "hud": {
+    "anchor": 4,
+    "x": 0.0,
+    "y": 4.0
+   }
+  },
+  "info_hud": {
+   "enabled": false,
+   "hud": {
+    "anchor": 2,
+    "x": 6.0,
+    "y": 6.0,
+    "docked": true
+   }
+  },
+  "hud_ping": {
+   "enabled": false
+  },
+  "hud_fps": {
+   "enabled": false,
+   "hud": {
+    "anchor": 3,
+    "x": 3.9999733,
+    "y": 4.0
+   }
+  },
+  "hud_nick": {
+   "hud": {
+    "anchor": 6,
+    "x": -54.41278,
+    "y": 67.30945
+   }
+  },
+  "server_ip": {
+   "enabled": false,
+   "settings": {
+    "scale": 1.85,
+    "icon_size": 18.0
+   },
+   "hud": {
+    "anchor": 4,
+    "x": 0.0,
+    "y": 65.93548
+   }
+  },
+  "smooth_hotbar": {
+   "enabled": false
+  },
+  "auto_sprint": {
+   "enabled": true
+  }
+ },
+ "server": {
+  "name": "Wificraft",
+  "address": "wificraft.pl",
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAapElEQVR4XuVbCVRVVdve59wLjjmAJpqVmXNOaaVlaaZlmTmnpjmU5VRmOZTzVIoToiICDqCIiIrMoII4IQ6oOCAqDuCAA5rzLHCf/9ln3y54b9/6lt/3/9//rSVrPeue8+599tnv/L77XgQA8TzDgfC8wYHwvMGB8LzBgfC8wYHwvMGB8LzBgWAbuFEI14lrxFUix3qfSewgkolddpD0rRYhEoktvE4ktvB6G7GT10lW2m64iU2YIHzP7xCe6efEglOHRcjDAK7xudhmfUbO3W5dM5U4SOyzYj9xiDhqxRHiAtT+/vx7OPBpT/i3BSDvJX0fSoo9+IIMjhSbMYz3zcmwGpNM7UNP4Zdx7/3ZIZi7KhxrwsPgvz4SA3zXwXl6LMSG3GhxACUMQUgBSBzAf5EAzkBtSmpUMi0hGZNa2ofJwi/t2mtz49DWJwaf+MShrMdGiLAbB7nJKmTiTeGbCi/vhcDFVL7uLvFAIT8bJxPWo9EYHwrhbrrBtBSCXFsy/18jgLNQApCM74HS/mEi6UlsRfe1CF4VhIfpO4Dr6cC1NOSkJGDo7IUQ4Rfvifi8m9O9/Pia68R95D+6iPyHl5D38CKQlwP592BfBCpPXgMyONZYWzKeBmUFkvG/8P8iAPl5mUiH0kQK1MYOY/arM8OQs309l8g1mIPlKj+vERZylYmunqtQ5IdFwAWp+VzkPsgm45coBCkA9Wl5TEHgEZYErqDAbubwnWUM5iRO4x2xl3EjGX/wuq2xB0n/jwrgihXyWrqC1HwWXETAQaREh0D+5T9WGjUYM5jLhjTxvJx0HE6Ox5Ub2ch/cpkTc2xz5KcShBRALo7vSsALv/pBRKXdosVN5bumiYDd6Lg4HN0WrUMxr00Qh/MjjT1I5uU+/mMCkBaQDeUKWcZ1u3dWbAIu7efjt5Q2H0ptXqJZXzGQ/0gKQZr9A1zOycS57FN48kgJARTGXxYgAcufuHPrPBKjQrF0ridMSxPhtHQb9oYFATdPAvfOIj10KSrNWw9xHp6GBZy07k3u9W+Y/98VwCUoad9CI2YEDxF/NaPt8iha7lkqj0w9VoxJpq5dPYNHD3iPx1CuIf/ycen6RVy6cZHOcctKs/+7hWyO42EOJrp7IiR4lZV+A8qtgPAguklcVp64C6UQub//UwFISNpD4+HvxLYMdPMLwsQ1sYjbv8vYlPrLM3DhchaycrJxPPMY4sOCkbp1PXZtCEZ4eAgWrQ7FnN+nY+qIqfCbOgfrA1ciLDER0etWYkdUCEJDgxERGY7D+/fgVuYRKKbziSe2t1hO7IZpcQzEA2wW+Rho7E0K4W+YfzYBSKYL+xJQi+hETBFXLUFi/5lD2uxg+AfSJB8y0D28jLgAb3hOnohxI8ai35ffY+CoP6zbfIxGH/eGqNoDosmPEM1HQNTuC1GpJUSXyRCDp0J8NwWi1QAIrSZElQ4QDTneqBeKNPsKlVr1QtNOA9GyXX+0/6wvvvtqMMYMGoo1kbFYF7oWH7fvgQG/u6Pmuo0wAZu4x942ZUnFFYIDn/YE28BNK6Rp3cz3EbF7ISbPh/bNGGjdf4HeezS0Si3Qvm13g0UfH6Y4/WOItrMhRi6FGL6ID76EKR5eWOo5k8x2hmByEMx+IoboyPlvdAf9tuCl0TLhl4CYweIinveeDyCCqNJd5yH2MQdGs4ryj4AYvRyiDdcsRwFWbgGXVj+hwdtdUMWtMZxafwVTcBy0RwyYtwvxYYUDn/YE28A9K+T1nUeXtZebQ288HtrcDdAOHIeWmwstTlZBZdCgTU+80bwTxBhudAsfOE3QUkXznhyvTlSG+CMcDFQQiwl/QKv+ObXcD2Ij789ZX+q7GhrXE34sLuhNwodgUhEZdpuTyCJqdoSozzWCeT2T5jrtBESNETDV+xQ6sEXkFeLDCvtlHAi2gUdW5BqTpovug6B9zRKVAZoLG5O080wFlal1alpU7wIRCLVpfwsYKKH95M6xVyDKN4F2MFtpezXp0xg9nStCNBvG6pA0Jg5NrucZYAhURKUyvZHu9QRiIblgPcV9PL1BuX7FtyFa04VCeb8MSphdaSFDx8o5MwQfF4+fhgOf9gTbgGRcQi4CtNK8/aBV6cvylIPpapKx6eakCReIL+dARJK+IB/Cmw8e59jcCIMh7eN+atEsYjPpA8NIFxAtx0Csgdq4XGvmYtJdIXYyqTNjigCuNf8xtAFroU0KoevQ4lIOQ8u6AC39EjTXuhBfLVautZDvXMs1WrrDtW1XiBu3z3LNNw0rKAQHPu0JtoH8QgBKmM6fv6hXbQMx/aoyz3vWTQ+YyAnFoM1ge5dI2nxuZEGuwZQWcopj5aD9NlsteptIIT7+TQngo0kQzGyGmUsNj/GEtCbt2GlQWypWzKUjmyqo+XyPFJBWohFE3fYQL9RgXGK7Gc15C2l1K/n5wRj4DBmAsStXQ+Rcv8n3OhnMW3lx4NOe8A8EIBEkPusBrc0S5ecnLEoAc5fRb1+HlnpT0aWPSzcwTDIfmtv70IIjbAtre+9Be/UTxczn05T/yrlniQG/c63XoF3IVvO38h0L70N8HwnRj/l+CN89YR5Epx8NQYnStSHWZXAe5/oSCzj/7f7YkhCGc+Fr8fK6WLlOV2H5VwRQ2HSAHqUyz99p1ZGmVf9H5bfbrAJYx6D4fk/10AFi3hUVkFjuC9ZFWq/p0FIOFgggjAFOex2Ga3Scq7Tva1GW0ZUZplgNaH9eV/NTueNAi7KSdVCxQK4RJbswJ6bV5gyQFPxB0lcQ47NR7oOvsX3nJlxO2owvgtbJ+e5C8vPMAijw/5fFwZNICGekyWBPWqMdhPstgzlWgdD2pUMPCFUP0S20732g9aOPszwQS/hGf2ozsyD8asPpDoIBUMaNrl6G34pFZJJVtGjNoFi2Dte5r+ZftKj4IH08gFgOFRsmBMBwiaZdVbZhsWjEpv470eTzPjh7Pg0nN0ahSfgGuU5bg5dnDoIyA8iHcuHx3hKG7vMUM/+atfoCosMaFfC2k8GbeQyGyhoMBlv2gvbhJHZxvJ+nApMR0f8ab8RsYZKpkdH+az/FnLdFfTb+llmlMcQTq6pkHIi/AW0U64OJxyE8bhrmrvWZowTQYbCa9wgqxbZbjnG/jiblIUb9yuwQtVOO/2oIQNYBt/+GT3uCbUDmTek7x3KSZq1iqMZNyL85U0Yz5Q1VqWdNfkEOJzSmR+3V9yDqfKXGZWDypQ/FKIa0AyegOTFyl26oBNA/ACICKmZIM6/RjWs3ezrlrU5mXHgR4qV3mPdZOzTpS9OXqZfZYvCkgnl3ic/csc57LmTluTY6Bj8uC2aMiZHrhRjW/EyFEK3ceCj1UsT8CIZZMISzBs88lADxGq1gzhNlljJQyejOUe1oJqvBatAqMD8vphkvIX0emQ/gnIccn8IKUTCiuzKKaxTA0GAlAC+ouVXoXnVaQ9wvtJHVWziXbvHqh7QOCrf4axAlasFwo6k+T2+601ikhNL3jBOmR8aedy1aiNILmUIt8H42C5Adn2x4rmDL+7MWI/8aE7thBffRqBVTUOcNRkUnVlDDR60BcXm4YtDsBu33Xcr8Z+QrDTNFGjWDuSoF0IBMlWbai1apzpPwJiqSyQYdwN6jYCMrqEHhBvFiPYgKb0C40H1c6SasLrX5BdmFysILPUfh3qGdvLunWmpr6+3NPkHEGYG4hgOf9gTbgNH9WYIr+8dgfWQE8u6wbX3C8ot/40cxE9QcoQTgQSSoh7ThM5UARHFoP/gov5TMywLFndWfCxkoS+270A2cacJjYpTvz7XCha7RlHHgaqGNrGQqE84QpVhOl32V9T9TnwsFYKYgFu4vmJd5BW/1HkH9nGWLeM04YDFaclpB5sYwvOG5UgbpsQ582hNsA/fQocTybTgfpXrw/Nwc41AjL/8BNsUEQVRrrzQn090aC/M7g1UTRmUzU1xxprL6dJNh/uz2ZN5mvm/SnwzUM8pi4UomytOsG7IZerc3xDt9Of49BJsZUZ3FVnd2hj/NhjbRC9oXDHQvvMxnXlcoJ2MI13F5k+9nhsmxbjgtE526/wDjzIH7lEdtsn2W5xEndiaghxcbqBP5Kxz4tCfYBvbc3vKrP6M/+AYyL7V//94FZF44AXmo0fa74TRZtrcf/UzGGfmr038rMoC9SAZZ/Igi1JgMdGVZrZWqoZir0lqNl6MPlyfc3oIoU0/5dWkyV6YamaRgikofl5mCrXGRakrrrjWsAuB8V8aYKuwEm7J97jCOaZnl8EcD0K3fz3iS90idMBnmfwsHj6UiNT4KPX1XSVdd6sCnPcE2sOrQzYRoebj5RJ3nPZHndPcM5vOvZmD1vOlo5EI/lunITGbdGKCca0MX5WGS5aosjwm9OONBsUqcx7kl6P8V31ICcK1pQHuhOszlG0IrXxdauRowlalC7XK8Il2lYn3GivJcpxThRMhymO7gxABYisJwlu5WGc6iEhpWbYGVmzYi6Ugqzl48ibv3r2Dvob2I25WEg2GBqOe9XtYL3zrwaU+wDfgfuLMlJtQQgDqlBc6mbkf/Lr3xYrPecO0+Gy8OWgLTJyNhrvoBTMVc4dyuF4rN8UYx32CYZ0ZCH5MI0/Ct0EduhYllrNmNMUAvyWBGxirUNYRn6vobnGMvQ/vjHLR5l+A8NgW6K7VetDx0Uzk4j/SAvn4jTL+vgLnnLOhtxsPcYjDMDb+EXrMNdBZOFSo1xDdfDcScX8ZixrDRWL94CfYlbULygSTcvXYSc1ZQ+zvvPaYAXBz4tCfYBmKvp4zxW85LeawNbA4KRMkarOH7LDU6NKPxYB2vxQLmsDtwYmQ2h4QVLCCLGFkay4JIzmNwdlp+Hnp5mntxWkSpmrSUF2DecUJFfdkTyFqAaVEjc4ZwirWEOeVGwZqyw+R6GjOdzq3p3o9hbjcZ+uJExiEGy6lecB46Aa5dfkTdNt+iY4/v8WOXDnDr0IeF25Fc7RCeIQZkoHfJ2fHA6W24uJkpr3YLVnSX5Qmsytmy6ZFCkBXhSrasZakNnzUFC9xhaoy/pWp0eQok64Hd3HSfeYY5C5q103ttYZZzZXkrOzpZEtPrtM+nGuaul2dKjD9VsOYFGGvIMwVDYDJ1fumteoHCm5fCD7vIOmMHYwS132E+nCs3g+a/1+LApz3BNsAMI/Zalr/rm2hp9PanECfPq4GD+eq4ahHz/7ijLHLuQPy6yzjJ0TxCChZI4/xGg6G9Owhi1jl1SMImShsSAd0sewEBbdZCNZdFkkhgA+T3wKggte/XGwLQSrdgL3C8YM3LLEwWH+N6FMrC28b7tS+ZbpMhD0WfZkC261JY0qLYSJmaDqHiktMc+LQn2Abkt7vnUFIMj8sTo2YYhx+2Qe8URmGWpRUbQ6vdnimvO3TNDfqEVQVzUuSZeV0GRWrS/ZA6+JDoE8hegP6tl4F++LSaa6FQ3RmkVt1QdcGEDJbM5ZgBWDCFHilYM3Yv16sCzcwAWqERtKqtob31DVtluuW4OIj91jbaWJO4I/cBoxbR6zJmrD4lC4On+bQn2AY2W+Q3Ld1N3WbAHJpQMHCJkq/FWr/Mm9BYmmolXoFWvDL9uTSch4cUHJRk34He7TeYpnirclkel0mz/YAdnzDBXI8uI01Vrpl1hRoaBm3TFVVUeeVDr9gUZlkBLisQgHYkA6aeP8H08UDotb6AXromdBdmEqfKql8YvvwpJrS1qRALiEGxML/eCua428cc+LQn2AbiDXjonadDj8ksWDSQLbFbH2q9BzQX5udyNVVaY0DTBkeo6u+GtTT+azHZDcp2d0AUNNd63KyZsWC+0U7LcZN3OFMZ2+OYdIgzUOeG9Xsa6U940gVu2G2O2tXlWcMrrAWcXKCVqU63YlqcGKfaY84x372HIrVZfDm9Y1ihc+/pbMYgO6Wn+bQn2AZkBRqWu0TvPItR96pts3rAVnZ81GItBqjSzNluDVWRojNXD4hWGkyzO3mQzVIf+nvxOsYpjuZcib1Cpjpau26BnnEWprVRDIaMAxcovG18Txt5OsSU6X4GYh/nXVVCteEIBeDCmkLWGKwstVJ1oE3YzZLYus/0U7TKkrSisnAetAD6LmyjEtwc+LQn2AZkXxNhmePUmS4wh5s9pgZMZy7B1GACmfjA0LqM5tIF9KLl4DQoXPkwo7K2Yg81X2A5Yqw88qZJm7ipBvRHmR1kYJSpsvCL/7QY6c40KAwmmraQJ8gyQ2RTUIcuQFuzj+tegbaanyUp+NJV6QYUQEVWmJMz1LEc19GZ+53rd4J5+RGW6ZgnNnKrkRZHPu0JtoEQxoAE9DfRBUxDmWf3wNCWNGvT9gyYPx0HE3t/rc0oaD8nMmU1gP5dmDriSiKGroepl3uBG7Bb094bpNJbL391rObHTBLCyL6T6fUsm/XbD9VcNp26RxpMFSjkadmqPqBmnYYsgpPeBs6NxsL0EjtHFxZMLzLQstzWa3wGMfu68X6Nwa/oiHFw7rdKKq4dmzEhovKF2PgsAliZxwdQVQxcDVOriUqyBywF3wlInM+VP2BQ3d5L3Gy/UJWj5XEZ22GTqAVT0p6CRTdSgy+wGhyfrgKitJZ+gSyB32VEp3AGLSuYu+U+9KY/QEzJUucO2ymUdsPozyVgrsBGqAy1X4wCkNpnDNAa91YnS8u4F0Z+526/QB8S+dBwZcnLagpgXb4jn/YE24A/H2LGEqufJJvf6IwiQzeqLzau202UPkeN6/W/gknGACkoaQFTDxku4vReh6dSqHkOawbZRstDzkhpFT/QKkoY7mF+76en1x5Nl5pzU6VPGUQ/ZGcoe4Ey6kCkbJ0PUbIahVeMrtJypGrPWXRpVILTJz9Bn3rkIC1C8bKUWJLnyKc9wTbAyTRRBkLUEX+kwoldnJm1vya/GSo8UVrE7J3Q3ZrBqcNsanc701EkxBfT6JdskNgciaHTUZIxQfdIhFNfL+gdp7NFngXR0QNaNXaITmx3GUtMjfszFWZB30pfTj7NoMbaYMJelt70eX+W39UYeEVxohK6DRyB4JholKjAWsHMQNhjkapKGVv0OZdRtOUQlsr31tN6hFicZ4MDn/YE28DiXAUfIhKfiGnp+Tr9Tq/1IZw8VqD4pjQUCdkH889BLJP7QXu9LUxu7OBM1Ib+svraqspHKPlaE1QozebHzFK0UlemzBbQSlZXnWEJZpEy9VG06vso9jLN+pVPYao5BM5EsWr9ULQOUy0LGK0W/Vuvj7c+7YXAsFDMXxbArv82fIOCDWGICu9C9KX7BN42rEUfewhOH9CyAjFD+FkUD1Y48GlPcBCAhDexFrVFEA6Ymg1DEWqhGEvfosXeQ/EqnSC4UVHufaXtUqwNStLPjQzBNOb6JtbHb0C1t9vAMF/5hYaJDZFOyO8Nuc6k+X4Y5ym/TZY9giuML1MNUEiy6uOc8i81MNbZnnYYu48y8Nw5huGjRxtr6I0HsiL8lrVDF4im30Ar8gpMn0+XgXaosfdCcODTnvC3AvAlFj6hH7E9D8M804zTj50+Gw1ntsFmtq6yGitK7bf+oh/2HNiLjQmxGD16AmZ6LMCYmfORnnUcG5K2Ysp0D0zw8MKAMX/gm5GT0Pfn8fj6l4lYEx+PLft2of/w8ejc5we07vYdmrK1rtuyC16q1Rx1m7bDyrhYrE1MxPKoGEzzWoT200NQ++O+MM4jir6qTomKSGFpMNftAN3r2n2xLL+e8OK+vXJtcODTnvAPBbBICkGC0TQIlfUwjHBagh2mYUfwo7sP7t/NQMEvN+SvONRfbv4NxGzfhj1pB5B17SzO52RiT/pBRO/cgejkJMTu2onIrZux69BenOX4mUuncTo7A5evn0V6Zjr2kJ568ggit22F58oQxG+OxNDJ1O6Eu3li3Ak4d3aHqf1kiNfYqptLM6usk8XYNu5R7VfGsUIozKOEA8E28HcCKGxOi7gg3Y6ZYlLz6WwP8w9ZWZY/Y7kP9UOpbOM47f6DSzhz9hiit2/F1pRk7DiwmxaxzWB8U/J2JO3fjW2ky7GkgynYTmvw8/HEybSdyLhwCpF8bklYFDZu2YCAWaNRcUSETHffM8KXZtWYLCb8iYEeK3H6SCKaTmM5POr4MQa/wdxbESMDBBTAgU97gm3gnwlAYikRguJi5qU7XcZ6I2sXC4DsfTidHIW7mXuVPIwfRknLuIVzF04gfleSwejO1D1IPrgHSRRGIu+PHE/FqcwjuHklHUHLvFH868Xo5r4C/gvcEegzG0G+czBl6iS8OjJIfuW23dBwEDqL8SlXZsz3heVWpvG2h+dSsIzBsd6kKOiLrh8TKywuhhCscODTnmAb+GcCkPfL8xTCUEt430kpMSYGjadFw3lsDJpOXIX98eHYnxCBQ7sTkJt3DcdPH0HCbgpgb7Kh8W37krGFn4eOHcCK1UHw9vHF/AVz8fq4NbK42i58bieVmbAR9aaE4bUpMRAzjt5nlPcxcjtrLjHtOAKmj6eVHTWYx+MsSEHjUTqipw5A0Unb5XlAE7GKbmuFA5/2hGcSgDQrKYAVhhCEiEEzbqwHK8hOIig3Qvye9EBM3YYqg7xwKC4QBzIOY/OeJCRaIa8z6Bqp0ctRQaZTj9QnwuPEOW56rrGeZDIOTdkLdGdF15brl2dZTEb4viiLWay6taXFimR0mBuKxcuWYpT3Snw9cwnaTAuE2/wkaKGPokW4xVmsJ/NWOPBpT/iXBBBIhKhS03jRWoJFoUjkhveikVhz8+bno2Zj/xo/ZKUlIf34ARwlzh3bjdR1i9HytwVMWQ/Pit2oxBZcowCECM63la82BuS6K4kQvi88XwpHiM3oyZLaV8xPPyf8cw6IlXfC2Mh5iR1obexBPh9WAAc+7Qn/tgBCrZ9yg+y+RIxF/p64hoi6c6LK76vw81wfzPdeBK9Fi/Cbhzeq/UGVxt5P55yKxlz5nNysZP4vAcg1Jf4SwGqrACKIWIs6u0gmthoCUfd/rSWf+49agL0A5AYTLPLH1Jo4jJ9FxPWtIuDoJeGfdkWE5uxm6zzW+MG1/OeKuH9RABukECxGt2dcS/y7Anhe4EB43uBAeN7gQHje4EB43uBAeN7gQHje8D+sghOKKVlU5QAAAABJRU5ErkJggg=="
+ }
+}

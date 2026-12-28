@@ -1,0 +1,102 @@
+{
+ "format": "move-visuals-profile",
+ "version": 14,
+ "modules": {
+  "lyrics_3d": {
+   "enabled": false,
+   "settings": {
+    "font": "minecraft",
+    "chunk_words": 3.0,
+    "exit": "tumble",
+    "color2": {
+     "argb": "#FF00BCFF",
+     "theme": false
+    },
+    "more": true
+   }
+  },
+  "wet_floor": {
+   "enabled": false
+  },
+  "better_rain": {
+   "enabled": false
+  },
+  "color_grading": {
+   "settings": {
+    "preset": "cg_vivid",
+    "saturation": 1.5,
+    "vibrance": 0.3,
+    "contrast": 1.1,
+    "brightness": 0.0,
+    "shadows": 0.0,
+    "daylight_palette": 1.0
+   }
+  },
+  "block_outline": {
+   "enabled": false
+  },
+  "crosshair": {
+   "enabled": false
+  },
+  "kill_effects": {
+   "settings": {
+    "effect": "angel"
+   },
+   "enabled": false
+  },
+  "hit_effects": {
+   "enabled": false
+  },
+  "jump_circles": {
+   "enabled": false
+  },
+  "capes": {
+   "settings": {
+    "cape_texture": "community_56b40332b1fda9977563bee0f0061a2314ce8429fa4f7a0db64a69a382e4d93f"
+   }
+  },
+  "custom_capes": {
+   "enabled": false
+  },
+  "target_hud": {
+   "settings": {
+    "scale": 0.85
+   },
+   "hud": {
+    "anchor": 1,
+    "x": 179.49992,
+    "y": 194.82756
+   }
+  },
+  "notifications": {
+   "enabled": false
+  },
+  "media_card": {
+   "enabled": false,
+   "hud": {
+    "anchor": 1,
+    "x": 6.0,
+    "y": 40.0,
+    "docked": true
+   }
+  },
+  "floating_hud": {
+   "enabled": false,
+   "settings": {
+    "potions": false,
+    "cooldowns": false,
+    "coords": true
+   }
+  },
+  "server_ip": {
+   "enabled": false
+  },
+  "smooth_hotbar": {
+   "enabled": false
+  }
+ },
+ "controls": {
+  "menu": "key.keyboard.o",
+  "zoom": "key.keyboard.unknown"
+ }
+}

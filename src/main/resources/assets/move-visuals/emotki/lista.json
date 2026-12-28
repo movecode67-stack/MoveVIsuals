@@ -1,0 +1,146 @@
+[
+ {
+  "id": "take_the_l",
+  "name": "Take the L",
+  "loop": 12.6,
+  "intro": 0.6
+ },
+ {
+  "id": "orange_justice",
+  "name": "Orange Justice",
+  "loop": 6.3,
+  "intro": 0.5
+ },
+ {
+  "id": "no_prada",
+  "name": "No Prada",
+  "loop": 7.4,
+  "intro": 0.6
+ },
+ {
+  "id": "toc_toc",
+  "name": "Toc Toc",
+  "loop": 5.9,
+  "intro": 0.4
+ },
+ {
+  "id": "balenci",
+  "name": "Balenci",
+  "loop": 5.1,
+  "intro": 0.3
+ },
+ {
+  "id": "aura_farming",
+  "name": "Aura Farming",
+  "loop": 7.4,
+  "intro": 1.2
+ },
+ {
+  "id": "six_seven",
+  "name": "67 Phonk",
+  "loop": 13.8,
+  "intro": 1.1
+ },
+ {
+  "id": "chicken_jockey",
+  "name": "Chicken Jockey",
+  "loop": 8.6,
+  "intro": 1.7
+ },
+ {
+  "id": "maybach_bounce",
+  "name": "Maybach Bounce",
+  "loop": 12.8,
+  "intro": 1.6
+ },
+ {
+  "id": "bambik",
+  "name": "Bambik",
+  "loop": 6.6,
+  "intro": 0.4
+ },
+ {
+  "id": "nya_nya",
+  "name": "Nya Nya",
+  "loop": 4.7,
+  "intro": 1.3
+ },
+ {
+  "id": "rollie",
+  "name": "Rollie",
+  "loop": 13.3,
+  "intro": 0.4
+ },
+ {
+  "id": "blue_bands",
+  "name": "Blue Bands",
+  "loop": 6.9,
+  "intro": 2.4
+ },
+ {
+  "id": "so_much",
+  "name": "So Much to Say",
+  "loop": 7.4,
+  "intro": 0.4
+ },
+ {
+  "id": "pirate_step",
+  "name": "Pirate Step",
+  "loop": 7.8,
+  "intro": 0.3
+ },
+ {
+  "id": "just_go",
+  "name": "Just Go",
+  "loop": 8.8,
+  "intro": 2.4
+ },
+ {
+  "id": "out_west",
+  "name": "Out West",
+  "loop": 6.9,
+  "intro": 1.3
+ },
+ {
+  "id": "oi_oi",
+  "name": "Oi Oi",
+  "loop": 12.5,
+  "intro": 0.6
+ },
+ {
+  "id": "floss",
+  "name": "Floss",
+  "loop": 8.4,
+  "intro": 0.4
+ },
+ {
+  "id": "bop",
+  "name": "BOP",
+  "loop": 7.6,
+  "intro": 2.2
+ },
+ {
+  "id": "ninja_style",
+  "name": "Ninja Style",
+  "loop": 14.9,
+  "intro": 0.5
+ },
+ {
+  "id": "popular_vibe",
+  "name": "Popular Vibe",
+  "loop": 15.0,
+  "intro": 2.6
+ },
+ {
+  "id": "say_so",
+  "name": "Say So",
+  "loop": 8.6,
+  "intro": 4.5
+ },
+ {
+  "id": "moonlight",
+  "name": "Moonlight",
+  "loop": 12.3,
+  "intro": 0.4
+ }
+]

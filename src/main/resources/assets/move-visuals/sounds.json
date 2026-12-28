@@ -1,0 +1,698 @@
+{
+  "hit.ting": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/ting"
+      }
+    ]
+  },
+  "hit.ting2": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/ting2"
+      }
+    ]
+  },
+  "hit.kalimba": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/kalimba"
+      }
+    ]
+  },
+  "hit.sparkle": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/sparkle"
+      }
+    ]
+  },
+  "hit.slice": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/slice"
+      }
+    ]
+  },
+  "hit.ricochet": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/ricochet"
+      }
+    ]
+  },
+  "hit.scratch": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/scratch"
+      }
+    ]
+  },
+  "hit.squeak": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/squeak"
+      }
+    ]
+  },
+  "hit.snap": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/snap"
+      }
+    ]
+  },
+  "hit.glitch": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/glitch"
+      }
+    ]
+  },
+  "hit.wub": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/wub"
+      }
+    ]
+  },
+  "hit.thunder": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/thunder"
+      }
+    ]
+  },
+  "hit.reward": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/reward"
+      }
+    ]
+  },
+  "hit.powerup": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/powerup"
+      }
+    ]
+  },
+  "hit.punch": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/punch"
+      }
+    ]
+  },
+  "hit.smack": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/smack"
+      }
+    ]
+  },
+  "hit.bonk": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/bonk"
+      }
+    ]
+  },
+  "hit.bass": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/bass"
+      }
+    ]
+  },
+  "hit.boom": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/boom"
+      }
+    ]
+  },
+  "hit.clang": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/clang"
+      }
+    ]
+  },
+  "hit.blade": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/blade"
+      }
+    ]
+  },
+  "hit.ding": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/ding"
+      }
+    ]
+  },
+  "hit.plink": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/plink"
+      }
+    ]
+  },
+  "hit.glass": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/glass"
+      }
+    ]
+  },
+  "hit.hitmarker": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/hitmarker"
+      }
+    ]
+  },
+  "hit.tap": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/tap"
+      }
+    ]
+  },
+  "hit.pop": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/pop"
+      }
+    ]
+  },
+  "hit.laser": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/laser"
+      }
+    ]
+  },
+  "hit.zap": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/zap"
+      }
+    ]
+  },
+  "hit.retro": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/retro"
+      }
+    ]
+  },
+  "hit.crystal": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/crystal"
+      }
+    ]
+  },
+  "hit.bubble": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/bubble"
+      }
+    ]
+  },
+  "hit.thock": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/thock"
+      }
+    ]
+  },
+  "hit.coin": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/coin"
+      }
+    ]
+  },
+  "hit.woodblock": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/woodblock"
+      }
+    ]
+  },
+  "hit.undertale": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/undertale"
+      }
+    ]
+  },
+  "hit.smite": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/smite"
+      }
+    ]
+  },
+  "hit.mbira": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/mbira"
+      }
+    ]
+  },
+  "hit.celesta": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/celesta"
+      }
+    ]
+  },
+  "hit.zeus": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/zeus"
+      }
+    ]
+  },
+  "hit.halo": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/halo"
+      }
+    ]
+  },
+  "hit.bell": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/bell"
+      }
+    ]
+  },
+  "hit.bonk2": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/bonk2"
+      }
+    ]
+  },
+  "hit.bubble2": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/bubble2"
+      }
+    ]
+  },
+  "hit.crit": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/crit"
+      }
+    ]
+  },
+  "hit.thump": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/thump"
+      }
+    ]
+  },
+  "hit.get": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/get"
+      }
+    ]
+  },
+  "hit.heavy": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/heavy"
+      }
+    ]
+  },
+  "hit.magic": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/magic"
+      }
+    ]
+  },
+  "hit.pok": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/pok"
+      }
+    ]
+  },
+  "hit.tick": {
+    "sounds": [
+      {
+        "name": "move-visuals:hit/tick"
+      }
+    ]
+  },
+  "kill.confirm": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/confirm"
+      }
+    ]
+  },
+  "kill.boom": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/boom"
+      }
+    ]
+  },
+  "kill.bell": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/bell"
+      }
+    ]
+  },
+  "kill.thunder": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/thunder"
+      }
+    ]
+  },
+  "kill.shatter": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/shatter"
+      }
+    ]
+  },
+  "kill.ascend": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/ascend"
+      }
+    ]
+  },
+  "kill.ko": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/ko"
+      }
+    ]
+  },
+  "kill.glitch": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/glitch"
+      }
+    ]
+  },
+  "kill.firework": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/firework"
+      }
+    ]
+  },
+  "kill.magic": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/magic"
+      }
+    ]
+  },
+  "kill.void": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/void"
+      }
+    ]
+  },
+  "kill.slash": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/slash"
+      }
+    ]
+  },
+  "kill.smite": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/smite"
+      }
+    ]
+  },
+  "kill.impact": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/impact"
+      }
+    ]
+  },
+  "kill.orb": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/orb"
+      }
+    ]
+  },
+  "kill.crit": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/crit"
+      }
+    ]
+  },
+  "kill.gong": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/gong"
+      }
+    ]
+  },
+  "kill.anvil": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/anvil"
+      }
+    ]
+  },
+  "kill.coins": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/coins"
+      }
+    ]
+  },
+  "kill.levelup": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/levelup"
+      }
+    ]
+  },
+  "kill.laser": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/laser"
+      }
+    ]
+  },
+  "kill.bassdrop": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/bassdrop"
+      }
+    ]
+  },
+  "kill.shine": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/shine"
+      }
+    ]
+  },
+  "kill.vine_boom": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/vine_boom"
+      }
+    ]
+  },
+  "kill.stationary": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/stationary"
+      }
+    ]
+  },
+  "kill.knife": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/knife"
+      }
+    ]
+  },
+  "kill.fortnite": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/fortnite"
+      }
+    ]
+  },
+  "kill.announcer": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/announcer"
+      }
+    ]
+  },
+  "kill.shocked": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/shocked"
+      }
+    ]
+  },
+  "kill.bone_crack": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/bone_crack"
+      }
+    ]
+  },
+  "kill.gunshot": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/gunshot"
+      }
+    ]
+  },
+  "kill.enrique": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/enrique"
+      }
+    ]
+  },
+  "kill.scream": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/scream"
+      }
+    ]
+  },
+  "kill.undertale": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/undertale"
+      }
+    ]
+  },
+  "ui.whoosh": {
+    "sounds": [
+      {
+        "name": "move-visuals:ui/whoosh"
+      }
+    ]
+  },
+  "ui.whoosh_on": {
+    "sounds": [
+      {
+        "name": "move-visuals:ui/whoosh_on"
+      }
+    ]
+  },
+  "kill.seraph": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/seraph"
+      }
+    ]
+  },
+  "kill.crystal": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/crystal"
+      }
+    ]
+  },
+  "kill.assassin": {
+    "sounds": [
+      {
+        "name": "move-visuals:kill/assassin"
+      }
+    ]
+  },
+  "eat.wificraft": {
+    "sounds": [
+      {
+        "name": "move-visuals:eat/wificraft1"
+      },
+      {
+        "name": "move-visuals:eat/wificraft2"
+      },
+      {
+        "name": "move-visuals:eat/wificraft3"
+      }
+    ]
+  },
+  "eat.crunch": {
+    "sounds": [
+      {
+        "name": "move-visuals:eat/crunch1"
+      },
+      {
+        "name": "move-visuals:eat/crunch2"
+      },
+      {
+        "name": "move-visuals:eat/crunch3"
+      }
+    ]
+  },
+  "eat.magic": {
+    "sounds": [
+      {
+        "name": "move-visuals:eat/magic1"
+      },
+      {
+        "name": "move-visuals:eat/magic2"
+      },
+      {
+        "name": "move-visuals:eat/magic3"
+      }
+    ]
+  },
+  "eat.carrot": {
+    "sounds": [
+      {
+        "name": "move-visuals:eat/carrot"
+      }
+    ]
+  },
+  "eat.cookie": {
+    "sounds": [
+      {
+        "name": "move-visuals:eat/cookie1"
+      },
+      {
+        "name": "move-visuals:eat/cookie2"
+      }
+    ]
+  },
+  "eat.crisps": {
+    "sounds": [
+      {
+        "name": "move-visuals:eat/crisps1"
+      },
+      {
+        "name": "move-visuals:eat/crisps2"
+      }
+    ]
+  }
+}
